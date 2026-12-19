@@ -27,7 +27,7 @@
 
 | № | Задача | Чему учит | Ролик |
 |---|---|---|---|
-| 01 | [Сколько стоит квартира](tasks/01-flat-price/README.md) | регрессия, ошибка в рублях, признаки | скоро |
+| 01 | [Сколько стоит квартира](tasks/01-flat-price/README.md) | регрессия, ошибка в рублях, признаки | [YouTube](https://youtube.com/shorts/CPqRQvPwwj8) · [Instagram](https://www.instagram.com/reel/DhIauAMxW4L/) |
 
 ## Лицензии
 
