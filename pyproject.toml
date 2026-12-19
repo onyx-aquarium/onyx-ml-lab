@@ -1,0 +1,17 @@
+[project]
+name = "onyx-ml-lab"
+version = "0.1.0"
+description = "Лаборатория машинного обучения The Onyx Dev: задачи из роликов, которые можно решить самому"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "pyarrow>=17",
+    "scikit-learn>=1.5",
+    "matplotlib>=3.9",
+    "jupyterlab>=4.2",
+    "ipywidgets>=8.1",
+]
+
+[tool.uv]
+package = false
